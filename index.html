@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mallikarjun Designers | Premium Embroidery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <style>
+        :root {
+            --primary: #4697d9;
+            --accent: #c5a059; /* Sophisticated Gold */
+            --white: #ffffff;
+            --transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; color: #090909; overflow-x: hidden; line-height: 1.6; }
+
+        /* Navigation */
+        .nav {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            padding: 20px 8%; background: rgba(198, 194, 195, 0.95);
+            backdrop-filter: blur(10px); display: flex;
+            justify-content: space-between; align-items: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        .logo h1 { font-family: 'Playfair Display', serif; font-size: 22px; text-transform: uppercase; letter-spacing: 2px; }
+        .logo span { color: var(--accent); }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://www.tajima.com/wp-content/uploads/2024/02/TMCR-VF_2.jpg'); /* Macro thread shot */
+            background-size: cover; background-position: center; background-attachment: fixed;
+            display: flex; align-items: center; justify-content: center; text-align: center; color: var(--white);
+        }
+        .hero-content h2 { font-family: 'Playfair Display', serif; font-size: clamp(35px, 6vw, 75px); margin-bottom: 20px; }
+
+        /* Expertise Grid */
+        .section { padding: 100px 8%; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 50px; }
+        
+        .card {
+            position: relative; height: 400px; border-radius: 15px; overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1); cursor: pointer;
+        }
+        .card img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
+        .card:hover img { transform: scale(1.1); }
+        
+        .card-overlay {
+            position: absolute; bottom: 0; left: 0; width: 100%;
+            padding: 30px; background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            color: rgba(16, 3, 3, 0.798); transition: var(--transition);
+        }
+        .card:hover .card-overlay { padding-bottom: 50px; background: rgba(197, 160, 89, 0.85); }
+
+        /* Form Styling */
+        .contact-section { display: flex; flex-wrap: wrap; background: #f9f9f9; }
+        .contact-img { flex: 1; min-width: 350px; background: url('https://images.unsplash.com/photo-1605518216938-7c31b7b14ad0?w=1000') center/cover; }
+        .contact-form { flex: 1; min-width: 350px; padding: 80px 8%; }
+        
+        input, textarea { 
+            width: 100%; padding: 15px; margin-bottom: 20px; 
+            border: 1px solid #866262; border-radius: 5px; outline: none; 
+        }
+        .btn { 
+            background: var(--accent); color: rgba(126, 116, 127, 0.373); padding: 15px 40px; 
+            border: none; cursor: pointer; font-weight: 600; text-transform: uppercase;
+            transition: var(--transition); width: 100%;
+        }
+        .btn:hover { background: var(--primary); transform: translateY(-3px); }
+
+        footer { background: #8b12b020; color: #777; padding: 50px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <nav class="nav">
+        <div class="logo"><h1>Embroidery Service</h1></div>
+        <div style="font-size: 14px; font-weight: 600;"><a href="tel:+919448364791">📞+91 9448364791</a></div>
+    </nav>
+    <section class="hero">
+        <div class="hero-content" data-aos="zoom-out">
+            <h2>Mallikarjun Designers</h2>
+            <p style="letter-spacing: 3px; text-transform: uppercase;">Premium Industrial Embroidery</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 style="font-family: 'Playfair Display'; font-size: 40px; text-align: center;">Our Specialties</h2>
+        <div class="grid">
+            <!-- Card 1 -->
+            <div class="card" data-aos="fade-up">
+                <img src="https://static.vecteezy.com/system/resources/previews/023/538/979/large_2x/modern-and-automatic-high-technology-embroidery-machine-for-textile-or-clothing-apparel-making-manufacturing-process-in-industrial-close-up-computerized-embroidery-machines-generative-ai-photo.jpg" alt="Apparel">
+                <div class="card-overlay">
+                    <h3>Custom Apparel Embroidery</h3>
+                    <p>High-end logos for corporate and fashion brands.</p>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://5.imimg.com/data5/TY/WY/LD/SELLER-4101272/denim-embossing2-500x500.jpeg" alt="Thread">
+                <div class="card-overlay">
+                    <h3>Embosing</h3>
+                    <p>Premium Embossing for Distinctive Brand Identity.</p>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="card" data-aos="fade-up" data-aos-delay="200">
+                <img src="https://360digitizingsolutions.com/shop/wp-content/uploads/2024/11/Tajima-TMAR-KC-Series-needle-breakage-.jpg" alt="Bulk">
+                <div class="card-overlay">
+                    <h3>Bulk Orders</h3>
+                    <p>Multi-head machinery for large scale production.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+            </form>
+        </div>
+    </section>
+    <section class="section" style="text-align: center; background: #f5f5f5;">
+    <h2 style="font-family: 'Playfair Display'; font-size: 36px; margin-bottom: 20px;">
+        Serving Across Bangalore
+    </h2>
+    
+    <p style="max-width: 700px; margin: auto; font-size: 16px; color: #555;">
+        We provide premium embroidery and embossing services across all areas of Bangalore. 
+        From bulk industrial work to custom branding, we deliver quality and precision to your doorstep.
+    </p>
+
+    <div style="margin-top: 30px;">
+        <a href="https://www.google.com/maps/dir//Mallikarjun+Designers,+Shop+No:%2344,+5th+Main+Rd,+Govindaraja+Nagar+Ward,+Pete+Channappa+Industrial+Estate,+Kamakshipalya,+Bengaluru,+Karnataka+560079/@12.9579483,77.4896913,6799m/data=!3m1!1e3!4m9!4m8!1m0!1m5!1m1!1s0x3bae3dc91a724063:0x3ba70fa6bfe185ae!2m2!1d77.5240014!2d12.982607!3e0?entry=ttu&g_ep=EgoyMDI2MDQyNy4wIKXMDSoASAFQAw%3D%3D"
+           target="_blank"
+           style="text-decoration: none; background: #c5a059; color: white; padding: 15px 30px; border-radius: 5px; font-weight: 600;">
+            📍 View Our Location on Map
+        </a>
+    </div>
+</section>
+
+    <footer>
+        <p>© 2026 Mallikarjun Designers | Professional Embroidery Services</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>
